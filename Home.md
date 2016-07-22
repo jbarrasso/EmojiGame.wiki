@@ -32,14 +32,14 @@ In some cases, a level may require a player to advance by interacting with in-ga
 ### Technical
 
 #### Scenes
-* Each new level or explorable area will require a new scene.
+* Each new level or explorable area will require a new scene. The reasoning behind this is because each area will have unique features and mechanics.
 
 #### Controls/Input
-[describe the control scheme used in the game]
+The main character interactions with things in the game by rolling into or near them. The user controls this easily by swiping/tapping on the screen. In some cases, a level might require the user to execute quick taps in succession or multiple taps simultaneously. The built-in functions touchesBegan, touchesMoved, and touchedEnded will handle all of these inputs.
 
 #### Classes/SKS
 * Classes
-  * [list classes needed and some basic information about required implementation]
+  * The main character and enemies will have their own classes. This is required because each will have their own unique movements. For instance, one level include banana-throwing monkeys. A Monkey class is implemented in order to create unpredictable and advanced throwing mechanics (how much impulse
 * SKS
   * [list SKS files you will need to create]
 
