@@ -39,9 +39,9 @@ The main character interactions with things in the game by rolling into or near 
 
 #### Classes/SKS
 * Classes
-  * The main character and enemies will have their own classes. This is required because each will have their own unique movements. For instance, one level include banana-throwing monkeys. A Monkey class is implemented in order to create unpredictable and advanced throwing mechanics (how much impulse
+  * The main character and enemies will have their own classes. This is required because each will have their own unique behaviors. For instance, one level includes banana-throwing monkeys. A Monkey class is implemented in order to create unpredictable and advanced throwing mechanics (randomized angular/linear forces/impulses).
 * SKS
-  * [list SKS files you will need to create]
+  * Anything that will be implemented/iterated frequently or that is unique and requires it's own sks file. So far, I have a MonkeyTree, Banana, MainCharacter, Jungle, and GameScene sks files. It's quite easy to create such files, and they allow my code structure and level design to be quickly and easily changed just by dragging a few nodes around.
 
 [Back to top ^](#)
 
@@ -52,13 +52,19 @@ The main character interactions with things in the game by rolling into or near 
 
 #### Week 7/25 - 7/31
 
-* [goals for the week, should be finishing all core gameplay]
+* Be 100% done with the Jungle level by this time. Next, move onto a new level/area. All mechanics/movement will have been carved out (jumping/rolling/dying/etc) by this time so this will mainly require creative thinking to create a compelling and challenging level. A way to achieve this will be to utilize the built in physics/mechanics of SpriteKit to allow me to create interesting interactions (experimenting with gravity/velocity/opacity/contacts & collisions) 
+
+1-2 days for brainstorming and setting up the basic scene
+2-3 days for implementing the rest of the code brainstormed in the first 2-3 days 
+
 
 #### Week 8/1 - 8/7
 
-* [goals for the week]
+* 1 week per level. Work on the new level idea.
+1-2 days for brainstorming and setting up the basic scene
+2-3 days for implementing the rest of the code brainstormed in the first 2-3 days
 
 #### Week 8/8 - 8/12
-* [goals for the week, should be finishing the polish -- demo day on Saturday!]
+* If there's time, get some polish in (animations, fades, transitions, etc).
 
 [Back to top ^](#)
