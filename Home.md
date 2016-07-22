@@ -8,19 +8,16 @@
     * [Controls/Input](#controlsinput)
     * [Classes](#classessks)
   * [MVP Milestones](#mvp-milestones)
-    * [Week 1](#week-7/25---7/31)
+    * [Week 1](#week-1)
     * [Week 2](#week-2)
     * [Week 3](#week-3)
-    * [Week 4](#week-4)
-    * [Week 5](#week-5)
-    * [Week 6](#week-6)
 
 ---
 
 ### Game Design
 
 #### Objective
-[explain the goal of the game]
+"EmojiGame is an RPG adventure-styled platformer. It's main inspirations come from games like Super Marios Bros/Paper Mario and Animal Crossing. The full concept, which originally included a fully customizable/upgradable "home base" with NPCs, quests, puzzles, and a thoughtful storyline, will be heavily narrowed down for the Make School Summer Academy. The "beta" or first version will include a few side-scrolling levels/explorable areas. The core gameplay of these levels will be to dodge/defeat enemies (and eventually) bosses in order to collect rewards. Later iterations and improvements to the game will make use of these rewards to complete or advance quests, unlock new levels, and/or earn coin/gold to be exchanged for 
 
 #### Gameplay Mechanics
 [detail the game mechanics, do not include anything about theme/artwork]
@@ -55,24 +52,13 @@
 
 #### Week 7/25 - 7/31
 
-* [goals for the week]
-
-#### Week 8/1 - 8/7
-_finishing a playable build_
-* [goals for the week, should be finishing a playable game]
-
-#### Week 8/8 - 8/12
-* [goals for the week]
-
-#### Week 4
 * [goals for the week, should be finishing all core gameplay]
 
-#### Week 5
-_starting the polish_
+#### Week 8/1 - 8/7
+
 * [goals for the week]
 
-#### Week 6
-_submitting to the App Store_
+#### Week 8/8 - 8/12
 * [goals for the week, should be finishing the polish -- demo day on Saturday!]
 
 [Back to top ^](#)
