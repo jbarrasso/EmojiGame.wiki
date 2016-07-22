@@ -55,16 +55,21 @@ The main character interactions with things in the game by rolling into or near 
 * Be 100% done with the Jungle level by this time. Next, move onto a new level/area. All mechanics/movement will have been carved out (jumping/rolling/dying/etc) by this time so this will mainly require creative thinking to create a compelling and challenging level. A way to achieve this will be to utilize the built in physics/mechanics of SpriteKit to allow me to create interesting interactions (experimenting with gravity/velocity/opacity/contacts & collisions) 
 
 1-2 days for brainstorming and setting up the basic scene
-2-3 days for implementing the rest of the code brainstormed in the first 2-3 days 
-
+2-3 days for implementing the rest of the code brainstormed in the first 1-2 days 
+2 days for user feedback/testing/cleaning things up
+_minimum work time: 5 days, maximum work time: 7 days_
 
 #### Week 8/1 - 8/7
 
 * 1 week per level. Work on the new level idea.
 1-2 days for brainstorming and setting up the basic scene
-2-3 days for implementing the rest of the code brainstormed in the first 2-3 days
+2-3 days for implementing the rest of the code brainstormed in the first 1-2 days 
+2 days for user feedback/testing/ and try to break the game looking for bugs
+_minimum work time: 5 days, maximum work time: 7 days_
 
 #### Week 8/8 - 8/12
 * If there's time, get some polish in (animations, fades, transitions, etc).
+2 days for polish and cleaning up
+2 days for gathering everything together: screenshots, description, etc.
 
 [Back to top ^](#)
