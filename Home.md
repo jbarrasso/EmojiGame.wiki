@@ -8,7 +8,7 @@
     * [Controls/Input](#controlsinput)
     * [Classes](#classessks)
   * [MVP Milestones](#mvp-milestones)
-    * [Week 1](#week-1)
+    * [Week 1](#week-7/25---7/31)
     * [Week 2](#week-2)
     * [Week 3](#week-3)
     * [Week 4](#week-4)
