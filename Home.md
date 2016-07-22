@@ -53,15 +53,15 @@
 ### MVP Milestones
 [The overall milestones of first playable build, core gameplay, and polish are just suggestions, plan to finish earlier if possible. The last 20% of work tends to take about as much time as the first 80% so do not slack off on your milestones!]
 
-#### Week 1
-_planing your game_
+#### Week 7/25 - 7/31
+
 * [goals for the week]
 
-#### Week 2
+#### Week 8/1 - 8/7
 _finishing a playable build_
 * [goals for the week, should be finishing a playable game]
 
-#### Week 3
+#### Week 8/8 - 8/12
 * [goals for the week]
 
 #### Week 4
